@@ -1,0 +1,87 @@
+﻿TurbyxV - Licenza d'uso
+
+Copyright (c) 2026 Giovanni Labrini. Tutti i diritti riservati.
+Pagina ufficiale: https://github.com/glabrini/TurbyxV
+
+Installando o usando TurbyxV (il "Software") accetti questa licenza.
+Se non la accetti, non installare e non usare il Software.
+
+1. Licenza gratuita per uso non commerciale
+Ti e' concessa una licenza gratuita, non esclusiva e non trasferibile per
+installare e usare il Software esclusivamente per scopi non commerciali:
+- uso personale e di studio;
+- didattica;
+- ricerca svolta da universita', enti pubblici di ricerca e organizzazioni
+  senza scopo di lucro, anche se in collaborazione con imprese o da esse
+  finanziata, purche' il Software sia usato solo dal personale dell'ente e
+  non venga fornito all'impresa.
+
+2. Uso commerciale
+Senza una licenza commerciale scritta dell'autore non e' consentito:
+- l'uso da parte di societa', imprese, liberi professionisti o altri
+  soggetti con scopo di lucro, anche solo interno;
+- l'uso per fornire a terzi servizi retribuiti (consulenze, progettazione,
+  analisi o calcoli per conto terzi).
+Fa eccezione la sola valutazione: un soggetto commerciale puo' provare il
+Software per non piu' di 30 giorni, senza usarne i risultati in progetti,
+prodotti o servizi. Per licenze commerciali: giovannilabrini17@gmail.com
+
+3. Citazione
+Se il Software contribuisce a risultati pubblicati o presentati (articoli,
+atti di convegno, tesi, report tecnici, presentazioni), devi citarlo
+indicando la versione usata, ad esempio:
+  Labrini, G. (2026). TurbyxV: turbomachinery CFD post-processing
+  tool (versione X.Y.Z) [Software]. https://github.com/glabrini/TurbyxV
+Se l'autore indica nella pagina ufficiale o nel file CITATION.cff un
+articolo di riferimento, devi citare anche quello.
+
+4. Limiti
+Salvo autorizzazione scritta dell'autore non puoi:
+- vendere, noleggiare, sublicenziare il Software;
+- ridistribuire il Software o il suo installer: per condividerlo indica
+  la pagina ufficiale, da cui ognuno lo scarica accettando questa licenza;
+- offrire il Software a terzi come servizio;
+- decompilare o disassemblare il Software, salvo i diritti inderogabili
+  di legge e quanto previsto al punto 5;
+- rimuovere avvisi di copyright, di licenza o di attribuzione.
+Il Software e' di proprieta' dei titolari dei diritti: questa licenza
+concede un diritto d'uso e non ne trasferisce la proprieta'.
+
+5. Componenti di terze parti
+Il Software include componenti di terze parti, ciascuno con la propria
+licenza, elencati in THIRD_PARTY_NOTICES.txt e nella cartella "licenses".
+Per quei componenti valgono le rispettive licenze, che prevalgono su questo
+documento. In particolare i diritti previsti dalla GNU LGPL v3 per Qt e
+PySide6 non sono limitati da questa licenza: puoi sostituire o modificare
+quelle librerie ed effettuare il reverse engineering necessario al debug di
+tali modifiche.
+
+6. Versioni di prova e assenza di garanzia
+Il Software e' in sviluppo attivo e puo' essere distribuito in versioni di
+prova. E' fornito "cosi' com'e'", senza garanzie di alcun tipo, nei limiti
+massimi consentiti dalla legge. I suoi risultati non sostituiscono la
+verifica dell'utente e non devono essere l'unica base per decisioni di
+progetto o di sicurezza.
+
+7. Limitazione di responsabilita'
+Nei limiti massimi consentiti dalla legge, l'autore non risponde di danni
+derivanti dall'uso o dall'impossibilita' di usare il Software. Restano
+salve la responsabilita' per dolo o colpa grave e i diritti inderogabili
+dell'utente.
+
+8. Marchi
+I nomi di prodotti e formati di terzi appartengono ai rispettivi
+titolari. La compatibilita' con un formato non implica affiliazione o
+approvazione.
+
+9. Versioni future e cessazione
+L'autore puo' cambiare la licenza delle versioni future; ogni versione
+resta regolata dalla licenza con cui e' stata distribuita. Questa licenza
+cessa automaticamente se ne violi i termini: in tal caso devi
+disinstallare il Software.
+
+10. Legge applicabile
+Questa licenza e' regolata dalla legge italiana. Restano salvi i diritti
+inderogabili del consumatore, compreso il foro del consumatore.
+
+Contatti: giovannilabrini17@gmail.com

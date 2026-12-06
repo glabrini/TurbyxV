@@ -1,0 +1,101 @@
+﻿TurbyxV - Third-party notices
+
+TurbyxV includes third-party software. Each component stays under its
+own license. The exact components and versions in this installation, with
+their license files, are listed in licenses/COMPONENTS.txt and in
+licenses/third_party/.
+
+
+Qt and Qt for Python (PySide6, Shiboken6)
+-----------------------------------------
+Copyright (C) The Qt Company Ltd. and other contributors.
+Used under the GNU Lesser General Public License version 3 (LGPLv3).
+Full texts: licenses/LGPL-3.0.txt and licenses/GPL-3.0.txt.
+
+TurbyxV uses these libraries as separate files in the installation
+folder (_internal/PySide6, _internal/shiboken6): you can replace them with
+modified, interface-compatible versions.
+
+The corresponding source code of the exact versions listed in
+licenses/COMPONENTS.txt (pyside-setup-everywhere-src-<version>.tar.xz and
+qt-everywhere-src-<version>.tar.xz, with SHA256SUMS.txt) is attached to
+the TurbyxV release of this version:
+  https://github.com/glabrini/TurbyxV/releases
+The same archives are also published by The Qt Company at:
+  https://download.qt.io/official_releases/QtForPython/
+  https://download.qt.io/official_releases/qt/
+For three years from the release of this version, the author will also
+provide that source code on request, at no charge beyond the cost of
+delivery. Contact: giovannilabrini17@gmail.com
+
+
+Tabler Icons (embedded SVG icons)
+---------------------------------
+MIT License. Copyright (c) 2020-2026 Pawel Kuna
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the "Software"),
+to deal in the Software without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Software, and to permit persons to whom the
+Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+
+FreeType (in Pillow, Matplotlib and other binary packages)
+----------------------------------------------------------
+FreeType is distributed under a choice of licenses; TurbyxV uses it under
+the FreeType License (FTL), whose full text is in the license files of
+the packages that include it (licenses/third_party/).
+Portions of this software are copyright (C) The FreeType Project
+(www.freetype.org). All rights reserved.
+
+
+GCC runtime libraries (in NumPy and SciPy binary packages)
+----------------------------------------------------------
+Windows: the GCC runtime (libgfortran, libgcc) is statically linked into
+the OpenBLAS DLLs of NumPy and SciPy (_internal/numpy.libs,
+_internal/scipy.libs), under the GNU GPL v3 with the GCC Runtime Library
+Exception 3.1, as stated in their license files. OpenBLAS (BSD) source:
+https://github.com/OpenMathLib/OpenBLAS
+Linux: libgfortran, libgcc_s and libstdc++ (GNU GPL v3 with the GCC
+Runtime Library Exception 3.1) and libquadmath (GNU Lesser General Public
+License version 2.1 or later) are separate shared libraries in the
+installation folder; libquadmath can be replaced with a modified,
+interface-compatible version without relinking TurbyxV.
+The files present in this installation are listed in
+licenses/COMPONENTS.txt; license texts are in the NumPy and SciPy folders
+of licenses/third_party/. Source code: GCC releases at
+https://gcc.gnu.org/releases.html (the GCC version used is stated in
+those license files). For three years from the release of this
+version the author will also provide the corresponding source code on
+request, at no charge beyond the cost of delivery.
+
+
+certifi (if present in this installation)
+-----------------------------------------
+Mozilla Public License 2.0 (licenses/third_party/certifi-<version>/).
+Unmodified. Source code of the exact version listed in
+licenses/COMPONENTS.txt: https://pypi.org/project/certifi/<version>/#files
+
+
+Other components
+----------------
+Python, NumPy, SciPy, Matplotlib, VTK, PyVista, pyvistaqt, QtPy, h5py/HDF5,
+Numba, llvmlite, NumExpr, Pillow, ImageIO, openpyxl and their other
+dependencies are under permissive licenses (BSD, MIT, Apache 2.0, PSF and
+similar; see licenses/third_party/ for the exact texts).
+Nothing in the TurbyxV license limits the rights granted by the licenses
+of these components (LGPL, MPL or other). The application was packaged with
+PyInstaller, whose bootloader is licensed under GPLv2 with an exception
+that allows its use in applications under other licenses.

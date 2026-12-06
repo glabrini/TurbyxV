@@ -1,0 +1,89 @@
+﻿TurbyxV - License Agreement
+
+Copyright (c) 2026 Giovanni Labrini. All rights reserved.
+Official page: https://github.com/glabrini/TurbyxV
+
+By installing or using TurbyxV (the "Software") you accept this
+license. If you do not accept it, do not install or use the Software.
+
+1. Free non-commercial license
+You are granted a free, non-exclusive, non-transferable license to install
+and use the Software solely for non-commercial purposes:
+- personal use and self-study;
+- teaching;
+- research carried out by universities, public research bodies and
+  non-profit organizations, including research in collaboration with or
+  funded by companies, provided that the Software is used only by the
+  staff of the institution and is not supplied to the company.
+
+2. Commercial use
+Without a written commercial license from the author, the following is
+not permitted:
+- use by companies, businesses, freelancers or other for-profit entities,
+  including internal use;
+- use to provide paid services to third parties (consulting, design,
+  analyses or computations on behalf of others).
+The only exception is evaluation: a commercial entity may try the
+Software for no more than 30 days, without using its results in projects,
+products or services. For commercial licenses: giovannilabrini17@gmail.com
+
+3. Citation
+If the Software contributes to results that are published or presented
+(papers, conference proceedings, theses, technical reports,
+presentations), you must cite it, stating the version used, e.g.:
+  Labrini, G. (2026). TurbyxV: turbomachinery CFD post-processing
+  tool (version X.Y.Z) [Software]. https://github.com/glabrini/TurbyxV
+If the author indicates a reference paper on the official page or in the
+CITATION.cff file, you must cite that paper as well.
+
+4. Restrictions
+Unless the author agrees in writing, you may not:
+- sell, rent or sublicense the Software;
+- redistribute the Software or its installer: to share it, point to the
+  official page, where everyone downloads it and accepts this license;
+- offer the Software to third parties as a service;
+- decompile or disassemble the Software, except as mandatory law allows
+  and as provided in section 5;
+- remove copyright, license or attribution notices.
+The Software is owned by its rights holders: this license grants a right
+of use and does not transfer ownership.
+
+5. Third-party components
+The Software includes third-party components, each under its own license,
+listed in THIRD_PARTY_NOTICES.txt and in the "licenses" folder. Those
+licenses apply to those components and prevail over this document. In
+particular, your rights under the GNU LGPL v3 for Qt and PySide6 are not
+limited by this license: you may replace or modify those libraries and
+reverse engineer as needed to debug such modifications.
+
+6. Pre-release versions and no warranty
+The Software is under active development and may be distributed as
+pre-release versions. It is provided "as is", without warranty of any
+kind, to the maximum extent permitted by law. Its results do not replace
+verification by the user and must not be the sole basis for design or
+safety decisions.
+
+7. Limitation of liability
+To the maximum extent permitted by law, the author is not liable for
+damages arising from the use of, or inability to use, the Software.
+Liability for willful misconduct or gross negligence and any mandatory
+user rights are unaffected.
+
+8. Trademarks
+Third-party product and format names belong to their respective owners.
+Compatibility with a format does not imply affiliation or endorsement.
+
+9. Future versions and termination
+The author may change the license of future versions; each version
+remains governed by the license it was distributed with. This license
+ends automatically if you breach its terms; you must then uninstall the
+Software.
+
+10. Governing law
+This license is governed by Italian law. Mandatory consumer rights,
+including the consumer's place of jurisdiction, are unaffected.
+
+In case of discrepancy between the Italian and English versions, the
+Italian version prevails.
+
+Contact: giovannilabrini17@gmail.com

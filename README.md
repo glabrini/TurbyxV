@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE.md"><img alt="License" src="https://img.shields.io/badge/license-free%20non--commercial-1f6feb"></a>
+  <a href="LICENSE_it.txt"><img alt="License" src="https://img.shields.io/badge/license-free%20non--commercial-1f6feb"></a>
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2011%20%7C%20Linux-13497a">
   <img alt="Built with" src="https://img.shields.io/badge/built%20with-PyVista%20%7C%20VTK%20%7C%20Qt-4fa3e0">
 </p>
@@ -25,15 +25,15 @@ L'installer è distribuito tramite le [Releases](https://github.com/glabrini/Tur
 The installer is distributed through this page's [Releases](https://github.com/glabrini/TurbyxV/releases).
 
 ## Licenza / License
-TurbyxV © 2026 glabrini — **binario chiuso, gratuito per uso non commerciale** / **closed-source binary, free for non-commercial use**.
-- Testo completo / Full text: [LICENSE.md](LICENSE.md)
-- Componenti di terze parti / Third-party components: [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)
+TurbyxV © 2026 Giovanni Labrini — **gratuito per uso non commerciale** / **free for non-commercial use**.
+- Licenza / License: [LICENSE_it.txt](LICENSE_it.txt) (italiano, prevalente / prevailing) · [LICENSE_en.txt](LICENSE_en.txt) (English)
+- Componenti di terze parti / Third-party components: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) · [licenses/](licenses/)
 
 ## Citazione / Citation
-Se usi TurbyxV per risultati pubblicati **devi citarlo** / If you use TurbyxV for published results you **must cite it**:
+Se il software contribuisce a risultati pubblicati o presentati **devi citarlo**, indicando la versione usata / If the software contributes to published or presented results you **must cite it**, stating the version used:
 
-> glabrini, *TurbyxV: post-processing CFD per turbomacchine*, https://github.com/glabrini/TurbyxV
+> Labrini, G. (2026). *TurbyxV: turbomachinery CFD post-processing tool* (version X.Y.Z) [Software]. https://github.com/glabrini/TurbyxV
 
 ## Contatti / Contact
-Per usi commerciali o altre richieste apri una [issue](https://github.com/glabrini/TurbyxV/issues).
-For commercial use or other requests open an [issue](https://github.com/glabrini/TurbyxV/issues).
+Licenze commerciali / Commercial licenses: giovannilabrini17@gmail.com
+Segnalazioni e richieste / Issues and requests: [issue](https://github.com/glabrini/TurbyxV/issues)
