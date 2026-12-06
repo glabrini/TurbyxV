@@ -1,40 +1,39 @@
-# TurbyxV
-Turbomachinery CFD postprocessing tool, pyvista VTK based.
+<p align="center">
+  <img src="assets/TurbyxV_banner.png" alt="TurbyxV — CFD post-processing · turbomachinery" width="100%">
+</p>
+
+<p align="center">
+  <a href="LICENSE.md"><img alt="License" src="https://img.shields.io/badge/license-free%20non--commercial-1f6feb"></a>
+  <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2011%20%7C%20Linux-13497a">
+  <img alt="Built with" src="https://img.shields.io/badge/built%20with-PyVista%20%7C%20VTK%20%7C%20Qt-4fa3e0">
+</p>
+
+**TurbyxV** è un software desktop di post-processing CFD pensato per le turbomacchine: carica soluzioni steady e unsteady, le visualizza in 3D e fornisce strumenti specifici per l'analisi di pale e stadi.
+**TurbyxV** is a desktop CFD post-processing tool built for turbomachinery: it loads steady and unsteady solutions, renders them in 3D and provides dedicated tools for blade and stage analysis.
+
+## Funzionalità / Features
+- **Srotolamento pala** / **Blade unrolling** — mappa la superficie della pala su coordinate (curvilinea, span) / maps the blade surface onto (curvilinear, span) coordinates.
+- **Medie temporali e serie temporali** / **Time averaging and time series** — più serie sincronizzate su una timeline comune / multiple series synchronised on a common timeline.
+- **Medie circonferenziali, lungo lo span e volumetriche a bin** / **Circumferential, spanwise and binned volume averages**.
+- **Calculator** con espressioni e script / with expressions and scripts, grafici **XY** con sovrapposizione di dati sperimentali (CSV) / **XY plots** with experimental data overlay (CSV).
+- **Editor Python e API** per automatizzare il post-processing / **Python editor and API** to automate post-processing.
+- Formati / Formats: **CGNS (HDF5)**, **VTKHDF** (lettura e scrittura / read and write), **CSV**.
+- Interfaccia bilingue italiano / inglese / Bilingual Italian / English UI.
+
+## Download
+L'installer è distribuito tramite le [Releases](https://github.com/glabrini/TurbyxV/releases) di questa pagina.
+The installer is distributed through this page's [Releases](https://github.com/glabrini/TurbyxV/releases).
+
 ## Licenza / License
+TurbyxV © 2026 glabrini — **binario chiuso, gratuito per uso non commerciale** / **closed-source binary, free for non-commercial use**.
+- Testo completo / Full text: [LICENSE.md](LICENSE.md)
+- Componenti di terze parti / Third-party components: [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)
 
-**TurbyxV** © 2026 glabrini. Tutti i diritti riservati. / All rights reserved.
-
-Questa è una versione **binaria chiusa, gratuita per uso non commerciale**.
-This is a **closed-source binary release, free for non-commercial use**.
-
-### Uso consentito / Permitted use
-- Uso gratuito per ricerca, didattica e studio personale, in ambito accademico e non commerciale.
-- Free use for research, teaching and personal study, in academic and non-commercial settings.
-
-### Uso non consentito / Not permitted
-- Uso commerciale, anche interno ad aziende, o in attività a pagamento, senza autorizzazione scritta dell'autore.
-- Commercial use, including internal use within companies or in paid activities, without written permission from the author.
-- Ridistribuzione, rivendita, sublicenza o pubblicazione dell'installer o dei suoi componenti, se non tramite questa pagina.
-- Redistribution, resale, sublicensing or republishing of the installer or its components, except through this page.
-- Inclusione, in tutto o in parte, in altri software o servizi; incorporazione, wrapping o uso come componente di altri prodotti.
-- Inclusion, in whole or in part, in other software or services; embedding, wrapping or use as a component of other products.
-- Decompilazione, reverse engineering o estrazione del codice, nei limiti consentiti dalla legge.
-- Decompilation, reverse engineering or code extraction, to the extent permitted by law.
-
-### Citazione / Citation
-Se usi TurbyxV per ottenere risultati pubblicati (articoli, tesi, presentazioni), **devi citarlo** come strumento di lavoro, indicando questa pagina:
-If you use TurbyxV to obtain published results (papers, theses, talks), you **must cite it** as a tool, referencing this page:
+## Citazione / Citation
+Se usi TurbyxV per risultati pubblicati **devi citarlo** / If you use TurbyxV for published results you **must cite it**:
 
 > glabrini, *TurbyxV: post-processing CFD per turbomacchine*, https://github.com/glabrini/TurbyxV
 
-### Garanzia / Warranty
-Il software è fornito "così com'è", senza garanzie di alcun tipo. L'autore non è responsabile di danni derivanti dall'uso.
-The software is provided "as is", without warranty of any kind. The author is not liable for any damages arising from its use.
-
-### Componenti di terze parti / Third-party components
-L'installer include librerie open source (es. PySide6/Qt, VTK, PyVista, NumPy, SciPy, h5py, matplotlib), ciascuna con la propria licenza, che resta valida per quel componente.
-The installer includes open-source libraries (e.g. PySide6/Qt, VTK, PyVista, NumPy, SciPy, h5py, matplotlib), each under its own license, which applies to that component.
-
-### Contatti / Contact
-Per usi commerciali o altre richieste: apri una issue su questa repo.
-For commercial use or other requests: open an issue on this repo.
+## Contatti / Contact
+Per usi commerciali o altre richieste apri una [issue](https://github.com/glabrini/TurbyxV/issues).
+For commercial use or other requests open an [issue](https://github.com/glabrini/TurbyxV/issues).
