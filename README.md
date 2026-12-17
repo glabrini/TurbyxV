@@ -23,6 +23,7 @@
 ## Demo / Demonstration
 
 Blade surface unwrapping and comparison of midspan heat transfer coefficients with experimental measurements.
+
 https://github.com/user-attachments/assets/e5d0b873-5d0d-4089-bad2-921988173110
 
 ## Download
